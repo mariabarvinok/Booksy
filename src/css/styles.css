@@ -1,0 +1,30 @@
+/**
+  |============================
+  | include css partials with
+  | default @import url()
+  |============================
+*/
+/* Common styles */
+@import url('./reset.css');
+@import url('./base.css');
+@import url('./container.css');
+@import url('./animations.css');
+
+/* Sections style */
+@import url('./header.css');
+@import url('./hero.css');
+@import url('./books.css');
+@import url('./feedbacks.css');
+@import url('./events.css');
+@import url('./article.css');
+@import url('./location.css');
+/* Footer style */
+@import url('./footer.css');
+
+/* Button to top */
+@import url('./button-up.css');
+
+/* Modals style */
+@import url('./modal.css');
+@import url('./modal-books.css');
+@import url('./modal-contacts.css');

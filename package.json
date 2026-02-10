@@ -1,0 +1,30 @@
+{
+  "name": "Booksy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=/Booksy/",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "glob": "^11.0.0",
+    "postcss": "^8.4.41",
+    "postcss-sort-media-queries": "^5.2.0",
+    "vite": "^7.0.0"
+  },
+  "author": "Maliuk-Olexandr <maliukolexandr@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "accordion-js": "^3.4.1",
+    "axios": "^1.10.0",
+    "esbuild": "^0.25.5",
+    "izitoast": "^1.4.0",
+    "modern-normalize": "^3.0.1",
+    "swiper": "^11.2.10",
+    "toastify-js": "^1.12.0",
+    "vite-plugin-full-reload": "^1.2.0",
+    "vite-plugin-html-inject": "^1.1.2"
+  }
+}
